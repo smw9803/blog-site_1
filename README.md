@@ -6,7 +6,6 @@ A plain HTML/CSS blog with no build step and no JavaScript. It loads fast and is
 
 The site name is already set to "Billable to Free". Find and replace across all files:
 
-- `Your Name` with your name (used in post metadata)
 - `example.com.au` with your real domain (appears in canonical links, `sitemap.xml` and `robots.txt`)
 
 Then replace each `[bracketed]` line in `about.html` and the three posts with your own writing, and delete the grey "Draft template" box on each post.
