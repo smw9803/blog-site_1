@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35406572/README.md)
-# blog-site_1# Your blog: setup guide
+# Your blog: setup guide
 
 A plain HTML/CSS blog with no build step and no JavaScript. It loads fast and is easy for search engines to read.
 
@@ -10,7 +9,7 @@ The site name is already set to "Billable to Free". Find and replace across all 
 - `Your Name` with your name (used in post metadata)
 - `example.com.au` with your real domain (appears in canonical links, `sitemap.xml` and `robots.txt`)
 
-Then replace each `[bracketed]` line in `about.html` and the three posts with your own writing, and delete the grey "Draft template" box on each post. Update the post dates to match when you publish.
+Then replace each `[bracketed]` line in `about.html` and the three posts with your own writing, and delete the grey "Draft template" box on each post.
 
 ## 2. Host it for free
 
@@ -34,3 +33,6 @@ Then connect your domain in the host's settings. A `.com.au` domain requires an 
 2. Update the title, description, canonical link, date and body.
 3. Add it to the list on `index.html` and as a new `<url>` in `sitemap.xml`.
 
+## Before you publish
+
+Keep content to your own experience and general information. Don't mention clients or your firm, and check your employment contract for social media and conflict clauses. Not financial or legal advice.
